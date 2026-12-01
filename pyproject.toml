@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.13.9,<0.14.0"]
+requires = ["uv_build>=0.11.7,<0.12.0"]
 build-backend = "uv_build"
 
 [project]
@@ -73,10 +73,6 @@ dev = [
 [project.scripts]
 gpsmerge = "gpsmerge.cli.app:main"
 
-[tool.uv]
-# uv_build 0.13 writes an sdist that older uv releases cannot unpack when building
-# the wheel from it, so fail early with a clear message instead.
-required-version = ">=0.13.9"
 
 [tool.isort]
 profile = "black"
