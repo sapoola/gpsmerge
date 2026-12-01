@@ -9,8 +9,6 @@ uv sync
 uv run gpsmerge --version
 ```
 
-You need uv 0.13.9 or newer (`uv self update`, or `brew upgrade uv`); older releases cannot build the sdist and `pyproject.toml` says so up front.
-
 `uv sync` installs the project, its dev tools and the test dependencies into `.venv`, exactly as pinned in `uv.lock`. Commit `uv.lock` whenever you change a dependency (`uv add`, `uv remove`, or `uv lock` after editing `pyproject.toml`).
 
 Install the git hooks once so the formatter and linters run on every commit:
